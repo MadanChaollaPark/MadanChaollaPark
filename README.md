@@ -11,7 +11,7 @@ I build web products, migrate data and modernize existing systems, with a focus 
 - **Elevenlabs - 1st place**.
 - **Anthropic - 1st place**.
 
-## Selected engineering work
+## Cool Things I built
 
 | Project | Software skills demonstrated | Explore |
 | --- | --- | --- |
